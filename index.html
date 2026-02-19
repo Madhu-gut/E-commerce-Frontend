@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopPro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ShopPro</h1>
+
+    <input type="text" id="search" placeholder="Search products...">
+
+    <select id="category-filter">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+        <option value="accessories">Accessories</option>
+    </select>
+
+    <div class="actions">
+        <button onclick="toggleTheme()">🌙</button>
+        <div class="wishlist-icon" onclick="toggleWishlist()">❤️ <span id="wishlist-count">0</span></div>
+        <div class="cart-icon" onclick="toggleCart()">🛒 <span id="cart-count">0</span></div>
+    </div>
+</header>
+
+<section class="products" id="product-list"></section>
+
+<!-- Cart -->
+<aside class="cart" id="cart">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <h3>Total: ₹<span id="cart-total">0</span></h3>
+</aside>
+
+<!-- Wishlist -->
+<aside class="wishlist" id="wishlist">
+    <h2>Your Wishlist</h2>
+    <div id="wishlist-items"></div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
